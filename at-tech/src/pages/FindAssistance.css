@@ -1,0 +1,217 @@
+.find-assistance-page {
+  min-height: 75vh;
+  padding: 55px 5%;
+  background:
+    radial-gradient(circle at 5% 20%, #dce9df 0 9%, transparent 9.5%),
+    radial-gradient(circle at 95% 10%, #ffe0c6 0 10%, transparent 10.5%),
+    radial-gradient(circle at 85% 95%, #f8d8df 0 9%, transparent 9.5%),
+    #faf7ef;
+    line-height: 0.8;
+}
+
+.assistance-hero {
+  max-width: 1400px;
+  min-height: 590px;
+  margin: 0 auto;
+  padding: 45px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 55px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 28px;
+  box-shadow: 0 15px 45px rgba(28, 61, 53, 0.08);
+}
+
+.assistance-visual {
+  position: relative;
+  min-width: 0;
+}
+
+.assistance-visual img {
+  display: block;
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  border-radius: 22px;
+  background: #e6eee7;
+}
+
+.visual-caption {
+  position: absolute;
+  left: 18px;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 17px;
+  border-radius: 30px;
+  background: white;
+  color: #17463f;
+  font-size: 13px;
+  font-weight: 600;
+  box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.caption-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #e97558;
+}
+
+.assistance-content {
+  max-width: 570px;
+}
+
+.assistance-eyebrow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 0 0 25px;
+  color: #17463f;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.assistance-eyebrow span {
+  width: 25px;
+  height: 1px;
+  background: #e97558;
+}
+
+.assistance-content h1 {
+  margin: 0 0 22px;
+  color: #123f39;
+  font-size: clamp(30px, 3vw, 54px);
+  line-height: 1.12;
+  letter-spacing: -1.8px;
+}
+
+.assistance-content h1 span {
+  color: #e97558;
+}
+
+.assistance-description {
+  margin: 0 0 25px;
+  color: #626965;
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.assistance-benefits {
+  display: grid;
+  gap: 14px;
+  margin: 0 0 30px;
+  color: #294a43;
+  font-size: 14px;
+}
+
+.assistance-benefits div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.benefit-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e0eee6;
+  color: #20594e;
+  font-weight: 800;
+}
+
+.assistance-register-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 19px 23px;
+  border-radius: 12px;
+  background: #e97558;
+  color: white;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 700;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.assistance-register-button:hover {
+  background: #d96146;
+  transform: translateY(-2px);
+}
+
+.assistance-register-button span {
+  font-size: 23px;
+}
+
+.assistance-login {
+  margin: 22px 0 0;
+  color: #666d68;
+  font-size: 14px;
+}
+
+.assistance-login a {
+  color: #d96146;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.assistance-login a:hover {
+  text-decoration: underline;
+}
+
+.assistance-note {
+  margin-top: 32px;
+  color: #8b928d;
+  font-size: 12px;
+}
+
+@media (max-width: 900px) {
+  .find-assistance-page {
+    padding: 30px 4%;
+  }
+
+  .assistance-hero {
+    grid-template-columns: 1fr;
+    padding: 28px;
+    gap: 35px;
+  }
+
+  .assistance-visual img {
+    height: 350px;
+  }
+
+  .assistance-content {
+    max-width: none;
+  }
+}
+
+@media (max-width: 500px) {
+  .assistance-hero {
+    padding: 18px;
+    border-radius: 18px;
+  }
+
+  .assistance-visual img {
+    height: 260px;
+  }
+
+  .assistance-content h1 {
+    font-size: 38px;
+  }
+
+  .assistance-register-button {
+    padding: 16px;
+    font-size: 13px;
+  }
+}
